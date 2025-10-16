@@ -1,0 +1,3 @@
+int_buffer buffer3 = f(int_buffer(5)); --> storlek constructor --> Move constructor --> Destruktor i slutet såklart
+int_buffer buffer5 = buffer4; --> Copy constructor --> Constructor copy från array --> storlek constructor 
+buffer5 = buffer4; --> Copy tilldelning --> Copy constructor --> Constructor copy från array --> storlek constructor
